@@ -1,0 +1,8 @@
+django
+djangorestframework
+python-dotenv
+pandas
+openpyxl
+langchain
+langchain-groq
+groq
